@@ -7,118 +7,22 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Sede Electrónica GF - Registro</title>
     <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-        body {
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-            min-height: 100vh;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            padding: 20px;
-        }
-        .container {
-            max-width: 700px;
-            width: 100%;
-            background: white;
-            border-radius: 20px;
-            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
-            padding: 40px;
-            animation: fadeIn 0.6s ease-in;
-        }
-        @keyframes fadeIn {
-            from {
-                opacity: 0;
-                transform: translateY(-20px);
-            }
-            to {
-                opacity: 1;
-                transform: translateY(0);
-            }
-        }
-        h1 {
-            text-align: center;
-            font-size: 28px;
-            font-weight: 700;
-            margin-bottom: 30px;
-            color: #2d3748;
-            text-transform: uppercase;
-        }
-        table {
-            width: 100%;
-            border-collapse: collapse;
-        }
-        td {
-            padding: 12px 8px;
-            vertical-align: middle;
-        }
-        .label {
-            font-weight: 600;
-            width: 35%;
-            color: #4a5568;
-            font-size: 14px;
-        }
-        input[type="text"] {
-            width: 100%;
-            padding: 12px;
-            border: 2px solid #e2e8f0;
-            border-radius: 8px;
-            font-size: 14px;
-            transition: all 0.3s ease;
-        }
-        input[type="text"]:focus {
-            outline: none;
-            border-color: #667eea;
-            box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
-        }
-        select {
-            width: 100%;
-            padding: 12px;
-            border: 2px solid #e2e8f0;
-            border-radius: 8px;
-            font-size: 14px;
-            background: white;
-            cursor: pointer;
-            transition: all 0.3s ease;
-        }
-        select:focus {
-            outline: none;
-            border-color: #667eea;
-            box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
-        }
-        .button-container {
-            display: flex;
-            gap: 15px;
-            justify-content: center;
-            margin-top: 30px;
-        }
-        button {
-            padding: 14px 30px;
-            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-            border: none;
-            border-radius: 10px;
-            cursor: pointer;
-            font-weight: 600;
-            font-size: 15px;
-            color: white;
-            transition: all 0.3s ease;
-            box-shadow: 0 4px 15px rgba(102, 126, 234, 0.4);
-        }
-        button:hover {
-            transform: translateY(-2px);
-            box-shadow: 0 6px 20px rgba(102, 126, 234, 0.6);
-        }
-        .btn-secondary {
-            background: linear-gradient(135deg, #718096 0%, #4a5568 100%);
-            box-shadow: 0 4px 15px rgba(113, 128, 150, 0.4);
-        }
-        .btn-secondary:hover {
-            box-shadow: 0 6px 20px rgba(113, 128, 150, 0.6);
-        }
+        /* ... [Tu CSS aquí] ... */
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); min-height: 100vh; display: flex; align-items: center; justify-content: center; padding: 20px; }
+        .container { max-width: 700px; width: 100%; background: white; border-radius: 20px; box-shadow: 0 20px 60px rgba(0,0,0,0.3); padding: 40px; animation: fadeIn 0.6s ease-in; }
+        @keyframes fadeIn { from {opacity: 0; transform: translateY(-20px);} to {opacity: 1; transform: translateY(0);} }
+        h1 { text-align: center; font-size: 28px; font-weight: 700; margin-bottom: 30px; color: #2d3748; text-transform: uppercase; }
+        table { width: 100%; border-collapse: collapse; }
+        td { padding: 12px 8px; vertical-align: middle; }
+        .label { font-weight: 600; width: 35%; color: #4a5568; font-size: 14px; }
+        input[type="text"], select { width: 100%; padding: 12px; border: 2px solid #e2e8f0; border-radius: 8px; font-size: 14px; transition: all 0.3s ease; }
+        input[type="text"]:focus, select:focus { outline: none; border-color: #667eea; box-shadow: 0 0 0 3px rgba(102,126,234,0.1);}
+        .button-container { display: flex; gap: 15px; justify-content: center; margin-top: 30px; }
+        button { padding: 14px 30px; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); border: none; border-radius: 10px; cursor: pointer; font-weight: 600; font-size: 15px; color: white; transition: all 0.3s ease; box-shadow: 0 4px 15px rgba(102,126,234,0.4); }
+        button:hover { transform: translateY(-2px); box-shadow: 0 6px 20px rgba(102,126,234,0.6);}
+        .btn-secondary { background: linear-gradient(135deg, #718096 0%, #4a5568 100%); box-shadow: 0 4px 15px rgba(113,128,150,0.4);}
+        .btn-secondary:hover { box-shadow: 0 6px 20px rgba(113,128,150,0.6);}
     </style>
     <script>
         function validarFormulario() {
@@ -127,12 +31,10 @@
             var apellidos = document.getElementById("apellidos").value.trim();
             var tramite = document.getElementById("tramite").value.trim();
             var entidad = document.getElementById("entidad").value;
-            
             if (dni === "" || nombre === "" || apellidos === "" || tramite === "" || entidad === "") {
                 alert("Todos los campos son obligatorios");
                 return false;
             }
-            
             return true;
         }
     </script>
@@ -140,10 +42,8 @@
 <body>
     <div class="container">
         <h1>📝 Nuevo Registro</h1>
-        
         <form action="ServletRegistro" method="post" onsubmit="return validarFormulario();">
             <input type="hidden" name="accion" value="grabar">
-            
             <table>
                 <tr>
                     <td class="label">DNI solicitante:</td>
@@ -173,7 +73,6 @@
                     </td>
                 </tr>
             </table>
-            
             <div class="button-container">
                 <button type="button" class="btn-secondary" onclick="location.href='index.jsp'">🏠 Volver</button>
                 <button type="submit">✔️ Grabar</button>

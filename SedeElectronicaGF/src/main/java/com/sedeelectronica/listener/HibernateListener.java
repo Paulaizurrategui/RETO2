@@ -18,7 +18,6 @@ public class HibernateListener implements ServletContextListener {
     public void contextInitialized(ServletContextEvent sce) {
         LOGGER.info("Inicializando Hibernate SessionFactory...");
         try {
-            // Forzar la inicialización de la SessionFactory
             HibernateUtil.getSessionFactory();
             LOGGER.info("Hibernate SessionFactory inicializada correctamente");
         } catch (Exception e) {
