@@ -25,3 +25,14 @@
         <session-timeout>30</session-timeout>
     </session-config>
 </web-app>
+
+    <!-- Servlet y mapping para compatibilidad -->
+    <servlet>
+        <servlet-name>ServletRegistro</servlet-name>
+        <servlet-class>com.sedeelectronica.servlet.ServletRegistro</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>ServletRegistro</servlet-name>
+        <url-pattern>/ServletRegistro</url-pattern>
+    </servlet-mapping>
+</web-app>
