@@ -1,9 +1,9 @@
 package com.sedeelectronica.listener;
 
 import com.sedeelectronica.util.HibernateUtil;
-import javax.servlet.ServletContextEvent;
-import javax.servlet.ServletContextListener;
-import javax.servlet.annotation.WebListener;
+import jakarta.servlet.ServletContextEvent;
+import jakarta.servlet.ServletContextListener;
+import jakarta.servlet.annotation.WebListener;
 import java.util.logging.Logger;
 
 /**
